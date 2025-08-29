@@ -30,7 +30,7 @@ Eine einfache, moderne Website für ein Fahrdienst-Unternehmen in Deutschland.
 ### Kontaktdaten ändern
 Bearbeiten Sie in `index.html` die Telefonnummer:
 ```html
-<p>+49 176 22957732</p>
+<p>+49 160 91560560</p>
 ```
 
 ### Farben anpassen
